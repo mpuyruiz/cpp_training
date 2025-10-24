@@ -6,8 +6,6 @@ SRC_DIR = exercises/$(EX)
 SRC = $(wildcard $(SRC_DIR)/*.cpp)
 BIN = $(SRC_DIR)/main.out
 
-.PHONY: all run clean
-
 all:
 	@echo "Building $(EX)..."
 	$(CXX) $(CXXFLAGS) -o $(BIN) $(SRC)
